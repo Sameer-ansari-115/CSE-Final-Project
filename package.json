@@ -1,0 +1,17 @@
+{
+  "name": "mern-ecommerce",
+  "version": "1.0.0",
+  "description": "A simple full-stack eCommerce app built with MongoDB, Express, React (Vite), and Node.js.",
+  "main": "index.js",
+ "scripts": {
+  "client": "npm run dev --prefix frontend",
+  "server": "nodemon backend/server.js",
+  "dev": "concurrently \"npm run server\" \"npm run client\""
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
